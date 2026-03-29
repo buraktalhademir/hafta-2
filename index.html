@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber-Fin Crypto Terminal | Görev 2</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Orbitron for numbers, Inter for UI -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Orbitron:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="loading">
+    <div id="aura" class="aura"></div>
+
+    <main class="container">
+        <header class="terminal-header">
+            <div class="logo">
+                <span class="status-dot"></span>
+                CRYPTO TERMINAL v1.0
+            </div>
+            <div class="timestamp" id="last-update">Sincronizing...</div>
+        </header>
+
+        <section class="portfolio-overview">
+            <div class="glass-card main-balance">
+                <h2>TOPLAM PORTFÖY DEĞERİ</h2>
+                <div class="balance-display">
+                    <span class="currency">₺</span>
+                    <span id="total-balance">0.00</span>
+                </div>
+                <div id="status-label" class="status-label">ANALİZ EDİLİYOR...</div>
+            </div>
+        </section>
+
+        <section class="market-grid">
+            <!-- BTC Card -->
+            <div class="glass-card coin-card" id="btc-card">
+                <div class="coin-header">
+                    <span class="coin-icon">₿</span>
+                    <h3>BITCOIN</h3>
+                </div>
+                <div class="coin-data">
+                    <p class="crypto-price" id="btc-price">₺0.00</p>
+                    <p class="asset-holding" id="btc-holding">Bütçen: 0.1 BTC</p>
+                </div>
+            </div>
+
+            <!-- ETH Card -->
+            <div class="glass-card coin-card" id="eth-card">
+                <div class="coin-header">
+                    <span class="coin-icon">Ξ</span>
+                    <h3>ETHEREUM</h3>
+                </div>
+                <div class="coin-data">
+                    <p class="crypto-price" id="eth-price">₺0.00</p>
+                    <p class="asset-holding" id="eth-holding">Bütçen: 1.0 ETH</p>
+                </div>
+            </div>
+
+            <!-- SOL Card -->
+            <div class="glass-card coin-card" id="sol-card">
+                <div class="coin-header">
+                    <span class="coin-icon">S</span>
+                    <h3>SOLANA</h3>
+                </div>
+                <div class="coin-data">
+                    <p class="crypto-price" id="sol-price">₺0.00</p>
+                    <p class="asset-holding" id="sol-holding">Bütçen: 50.0 SOL</p>
+                </div>
+            </div>
+
+            <!-- USD Card -->
+            <div class="glass-card coin-card" id="usd-card">
+                <div class="coin-header">
+                    <span class="coin-icon">$</span>
+                    <h3>DOLAR (USD/TRY)</h3>
+                </div>
+                <div class="coin-data">
+                    <p class="crypto-price" id="usd-price">₺0.00</p>
+                    <p class="asset-holding" id="usd-holding">Bütçen: $2000</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="controls">
+            <div class="input-group">
+                <label for="threshold">Kâr/Zarar Eşiği (TRY)</label>
+                <div class="input-wrapper">
+                    <input type="number" id="threshold" value="5000000">
+                    <span class="glow-border"></span>
+                </div>
+            </div>
+            <p class="help-text">Eşiği değiştirerek ekranın rengindeki değişimi (Kâr=Yeşil, Zarar=Kırmızı) test
+                edebilirsiniz.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
